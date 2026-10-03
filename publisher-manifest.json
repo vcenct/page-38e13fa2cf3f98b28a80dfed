@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "88a52500d6bdbe7cdbbcee97",
+  "owner": "vcenct",
+  "repo": "page-38e13fa2cf3f98b28a80dfed",
+  "title": "胡萝卜速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "38e13fa2cf3f98b28a80dfed",
+      "a": "胡萝卜速",
+      "b": "",
+      "entity": "胡萝卜速",
+      "brand": "胡萝卜速",
+      "separator": "",
+      "path": "index.html",
+      "hash": "ddd5b03e48e18cc1103f4ef32b4315e010bda16932041ed2ef52e28b31d6a259",
+      "content": {
+        "keyword1": "胡萝卜速",
+        "keyword2": "",
+        "primary_entity": "胡萝卜速",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "胡萝卜速提供稳定机场订阅与VPN梯子网络加速服务，覆盖多端客户端下载、高速节点与流媒体解锁，欢迎访问官网了解套餐并获取官方下载指引。",
+          "AI_DESCRIPTION": "胡萝卜速提供稳定机场订阅与VPN梯子网络加速服务，覆盖多端客户端下载、高速节点与流媒体解锁，欢迎访问官网了解套餐并获取官方下载指引。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>html{font-size:16px}body{margin:0;background:#FFF8F3;color:#2A2420;font-family:PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif;line-height:1.75;overflow-x:hidden}*{box-sizing:border-box}a{color:#C45A42;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:920px;margin:0 auto;padding:0 16px}header.hero{padding:80px 16px 40px;text-align:center}h1{margin:0 0 18px;font-size:2.35rem;line-height:1.25;letter-spacing:.06em;color:#C45A42}p.lead{margin:0 auto 22px;max-width:640px;color:#5C534C;font-size:1.08rem}nav.bar{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 16px;padding:8px 0 12px;font-size:.95rem}section{padding:28px 0}h2{margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid #F0D9D0;color:#C45A42;font-size:1.5rem}h3{margin:18px 0 8px;font-size:1.12rem}p,li{color:#3A332F}.muted{color:#5C534C}.plans{display:flex;flex-direction:column;gap:14px}.plan{background:#fff;border:1px solid #F0D9D0;border-radius:12px;padding:18px 18px 16px}.plan.featured{border-color:#E06A50;box-shadow:0 6px 18px rgba(224,106,80,.14)}.badge{display:inline-block;margin-bottom:8px;padding:2px 8px;border-radius:999px;background:#E06A50;color:#fff;font-size:.75rem}.price{margin:4px 0;font-size:1.45rem;font-weight:700;color:#E06A50}.annual{margin:0 0 10px;font-size:.9rem;color:#5C534C}ul{margin:8px 0 0;padding-left:1.2em}.faqbox{background:#FFF1EB;border:1px solid #F0D9D0;border-radius:12px;padding:18px 14px 10px}details{margin:0 0 10px;background:#fff;border:1px solid #F0D9D0;border-radius:8px;padding:0 12px}summary{padding:12px 0;font-weight:600;cursor:pointer}details p{margin:0;padding:0 0 12px;color:#5C534C}.grid{display:flex;flex-direction:column;gap:10px}.card{background:#fff;border:1px solid #F0D9D0;border-radius:10px;padding:14px}ol{margin:8px 0 0;padding-left:1.2em}footer{margin-top:12px;padding:28px 16px 40px;border-top:1px solid #F0D9D0;color:#5C534C;font-size:.9rem}.foot-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 16px}.ad{background:#fff;border:1px dashed #E06A50;border-radius:10px;padding:12px 14px;margin:8px 0}@media (min-width:760px){.plans{flex-direction:row;align-items:stretch}.plan{flex:1}h1{font-size:2.7rem}header.hero{padding:96px 16px 56px}}</style><header class=\"hero\"><div class=\"wrap\"><nav class=\"bar\" aria-label=\"页面导航\"><a href=\"#intro\">简介</a><a href=\"#plans\">套餐</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></nav><h1>胡萝卜速</h1><p class=\"lead\">胡萝卜速官方网站。面向跨境办公、流媒体与游戏加速的机场订阅服务，提供 VPN 梯子网络加速、稳定节点与多端客户端下载指引。</p><p class=\"muted\">官网正版渠道 · 订阅后即可导入客户端使用</p></div></header><main id=\"top\"><div class=\"wrap\"><section id=\"intro\"><h2>品牌简介</h2><p>胡萝卜速是面向个人与小团队的机场订阅品牌，核心能力是把可用的高速节点、清晰的客户端导入流程和可预期的流量套餐放在同一套服务里。访问胡萝卜速官网，即可对照套餐完成订阅，并按系统获取对应客户端下载与配置说明。</p><p>服务侧重点包括：日常网页与资料访问加速、主流流媒体解锁、以及针对延迟敏感场景的专线优化。旗舰与团队档位提供 IPLC 游戏加速与更高并发设备数，基础档适合轻度使用与入门体验。</p><h3>官方身份与获取方式</h3><p>本页为胡萝卜速官方网站信息页。套餐价格、流量额度与设备台数为官网公示口径。完成订阅后，在会员中心复制订阅链接，导入 Clash、Shadowrocket、Surge 或系统官方客户端即可连接。官方下载入口见 <a href=\"#download\">客户端下载</a> 章节，避免来路不明的安装包。</p><h3>节点与线路说明</h3><p>节点池覆盖香港、日本、新加坡、台湾、美国等常用区域，普通线路适合浏览与轻度视频；旗舰版起启用 IPLC 专线与原生流媒体解锁节点，降低游戏与会议场景的抖动。实际速度受本地宽带、时段与所选节点影响，建议在客户端内测速后固定常用节点。</p></section><section id=\"plans\"><h2>订阅套餐</h2><p class=\"muted\">按月计费，年付可锁定更优惠单价。流量为每月额度，周期结束按套餐重置。以下为官网在售方案。</p><div class=\"plans\"><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"annual\">按年付仅需 ¥150/年</p><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><p class=\"badge\">推荐</p><h3>旗舰版</h3><p class=\"price\">¥35/月</p><p class=\"annual\">按年付仅需 ¥350/年</p><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"annual\">按年付仅需 ¥850/年</p><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div></section><section id=\"scenes\"><h2>使用场景</h2><div class=\"grid\"><div class=\"card\"><h3>跨境协作与资料访问</h3><p>远程会议、代码仓库、学术数据库与云盘同步时，选择邻近区域节点可减少超时。基础版即可覆盖日常办公；多设备同时在线时建议旗舰版。</p></div><div class=\"card\"><h3>流媒体与内容解锁</h3><p>需要稳定播放时，使用标注原生解锁的节点，并避免频繁切换地区。旗舰版对全节点流媒体策略做了统一优化，减少因线路混用导致的地区判断失败。</p></div><div class=\"card\"><h3>游戏与实时对战</h3><p>对延迟和丢包敏感的游戏，优先走 IPLC 专线。团队版提供更高带宽与定制路由，适合工作室或多人口径的固定开黑环境。</p></div><div class=\"card\"><h3>差旅与公共网络</h3><p>酒店或公共 Wi-Fi 环境下，先连接胡萝卜速节点再访问工作系统，可降低中间人窥探与页面劫持风险。请仅从官网指引下载客户端。</p></div></div></section><section id=\"guide\"><h2>操作说明</h2><p>胡萝卜速的使用路径可以概括为：选套餐、取订阅、下客户端、导入连接。无需额外插件脚本，按系统选择对应应用即可。</p><h3>订阅与导入</h3><ol><li>在本页对照流量与设备数选择基础版、旗舰版或团队版。</li><li>完成官网订阅后，进入会员中心复制机场订阅链接（Clash / 通用订阅）。</li><li>打开客户端，选择「从 URL 更新订阅」或「添加配置」，粘贴链接并更新节点列表。</li><li>按场景挑选节点：浏览选普通线路，影视选解锁节点，游戏选 IPLC。</li><li>连接成功后，在系统网络设置中确认系统代理或 TUN 模式已启用。</li></ol><h3>使用建议</h3><p>同一订阅可在额度内的多台设备使用，超出同时在线台数会被踢出最早连接。流量将尽时，客户端通常会提示剩余额度，可在周期内升级套餐或等待下月重置。若某节点异常，先更新订阅再更换同区域备用节点。</p></section><section id=\"download\"><h2>客户端下载与官网指引</h2><p>胡萝卜速兼容主流代理客户端。请通过官网下载章节核对应系统，再导入订阅，避免第三方修改版。</p><div class=\"grid\"><div class=\"card\"><h3>桌面端</h3><p>Windows 与 macOS 建议使用 Clash 系图形客户端或官方兼容核心。安装后开启系统代理，导入订阅即可。Linux 用户可使用兼容 Clash 配置的命令行或图形前端。</p></div><div class=\"card\"><h3>移动端</h3><p>Android 可使用 Clash 兼容客户端；iOS 常用 Shadowrocket、Stash 或 Surge（需自行购买应用）。导入同一订阅链接后，在蜂窝网络与 Wi-Fi 下均可切换节点。</p></div><div class=\"card\"><h3>官方下载说明</h3><p>进入 <a href=\"#download\">客户端下载</a> 对应条目，按系统名称获取安装包或商店应用名。订阅链接只在胡萝卜速官网会员中心生成，不要把链接公开发布。</p></div></div></section><section id=\"faq\"><h2>常见问题</h2><div class=\"faqbox\"><details><summary>胡萝卜速是什么？和普通加速器有何不同？</summary><p>胡萝卜速是机场订阅型网络加速服务：你购买的是可更新的节点订阅，而不是单一固定线路。官网提供套餐、节点策略与多端客户端下载指引，适合需要同时覆盖浏览、流媒体和游戏的用户。</p></details><details><summary>如何完成机场订阅并下载客户端？</summary><p>先在套餐区选定档位并完成官网订阅，再到会员中心复制订阅链接。随后按系统在客户端下载章节安装 Clash、Shadowrocket 等应用，将链接导入并更新节点。整条路径均以胡萝卜速官网公示信息为准。</p></details><details><summary>支持哪些设备，能否多台同时在线？</summary><p>支持 Windows、macOS、Android、iOS 及常见 Clash 兼容环境。基础版 3 台、旗舰版 5 台、团队版 20 台同时在线。超过台数时，最早建立的连接会被断开，流量仍按套餐月额度计算。</p></details><details><summary>节点能否解锁流媒体，游戏延迟如何？</summary><p>基础版提供基础流媒体解锁；旗舰版与团队版强调全节点原生解锁，并含 IPLC 专线以优化游戏加速。播放前请选择对应地区的解锁节点，游戏则固定一条延迟最低的专线，避免频繁测速切换。</p></details><details><summary>流量用完或套餐到期后怎么办？</summary><p>月度流量用尽后，当月加速会暂停，次月按套餐额度重置。到期前可在官网续费或年付锁定价格。如需更多流量或设备数，可在周期内升级到旗舰版或团队版，剩余天数按差价规则折算（以会员中心展示为准）。</p></details><details><summary>如何确认自己走的是官方下载与正版订阅？</summary><p>只在胡萝卜速官网获取套餐与订阅链接，客户端安装包以本页「客户端下载」列出的系统名称为准。不要轻信来路不明的配置文件。工单优先通道对旗舰版与团队版开放，团队版另有专属客户经理。</p></details><details><summary>企业或工作室是否适合团队版？</summary><p>团队版面向多设备、高流量和需要定制路由的小团队，提供 VIP 高带宽节点与客户经理服务。若仅个人轻度使用，基础版或旗舰版更合适。定制路由需求可在订阅后通过工单说明网段与分流策略。</p></details></div></section><section id=\"ads\"><h2>合作与广告</h2><div class=\"ad\"><p>品牌合作广告位：云主机、域名与安全证书伙伴可在官网渠道洽谈文字合作。咨询请通过页脚工单入口，不在页面收集表单信息。</p></div></section><section id=\"links\"><h2>网站地图与友链</h2><p class=\"foot-links\"><a href=\"#top\">首页</a><a href=\"#intro\">品牌简介</a><a href=\"#plans\">订阅套餐</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></p><p class=\"foot-links\">友链：<a href=\"#guide\">配置文档</a><a href=\"#download\">官方下载</a><a href=\"#faq\">帮助中心</a><a href=\"#plans\">套餐说明</a></p></section></div><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer><div class=\"wrap\"><p>胡萝卜速官网 · 机场订阅与 VPN 梯子网络加速服务信息页</p><p>联系与工单请使用会员中心入口。本页仅提供静态说明，不含评分或用户评论。</p><p>© 胡萝卜速 官方网站</p></div></footer>",
+          "hash": "0560a5d2a0d795e732da58112d827ef54433b42ae42beaadc84883186201a6a6",
+          "seo": {
+            "title": "胡萝卜速官网｜机场订阅 VPN 梯子加速器与客户端下载",
+            "keywords": "胡萝卜速,胡萝卜速官网,胡萝卜速机场,胡萝卜速VPN,机场订阅,VPN加速器,梯子,网络加速,客户端下载,官方下载",
+            "description": "胡萝卜速提供稳定机场订阅与VPN梯子网络加速服务，覆盖多端客户端下载、高速节点与流媒体解锁，欢迎访问官网了解套餐并获取官方下载指引。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gsc-member.cn",
+    "host": "p-e2485c1d48.gsc-member.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "gsc-member.cn",
+      "url": "https://gsc-member.cn/",
+      "label": "SPcloud",
+      "apex": "gsc-member.cn",
+      "kind": null,
+      "identity": "ktndvbp/page-1a85639f52d5d64438b2b14c"
+    },
+    {
+      "host": "aquckkp.cn",
+      "url": "https://aquckkp.cn/",
+      "label": "胡萝卜速",
+      "apex": "aquckkp.cn",
+      "kind": null,
+      "identity": "udpnwkmrjse/page-18f64a95d673809219f97bdb"
+    },
+    {
+      "host": "aqxihu.cn",
+      "url": "https://aqxihu.cn/",
+      "label": "胡萝卜速",
+      "apex": "aqxihu.cn",
+      "kind": null,
+      "identity": "geubjhv/page-6832618c53338c9cf723c1d4"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "4a8c82c14ed595f0c5d27f00626ee5e2454dbbf38a7648cde1e5dfe7bda0b0d7",
+    "sitemap.xml": "cdb792187ba464a92fdba753fbfe38c1722fd4272c69283d4bd652c33528cfa3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fb663d7140bdb5f347dfd98adfa8152d3716a1fe72ca0a28d36aac6a0b2afcaa",
+    "robots.txt": "99f3b5918df823ebffbabb819f046377421972a3fcc0b674a6298aacce492f9d",
+    "0fed8417fac8493d727e2f5b4ed0c663.txt": "2cb5f67dc04edeed2f004d59afdd3539601954eb43521357796c8484f5f50e99"
+  },
+  "revision": "5cc5da2827d0b45fbdf7e9b56315ee54658959316777f33f18ee7b8cead99f9f"
+}
